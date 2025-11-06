@@ -1,6 +1,6 @@
 services:
   - type: web
-    name: chat-server
+    name: chat-server-4
     runtime: python
     plan: free
     buildCommand: pip install -r requirements.txt
